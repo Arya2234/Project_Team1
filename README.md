@@ -226,3 +226,14 @@ The frontend architecture allows easy addition of:
 ## 📌 Summary
 
 The AI Tool Finder Frontend is a clean, modular, and scalable client-side application that complements the FastAPI backend. It demonstrates real-world frontend practices such as REST API integration, JWT-based authentication, role-based UI control, and dynamic content rendering using Vanilla JavaScript.
+
+
+# AI Tool Finder - Team Contributions
+
+## Team Members and Responsibilities
+
+| Area of Work                          | Team Members                                  | Responsibilities |
+|--------------------------------------|-----------------------------------------------|-----------------|
+| **LoginPage**    | Hem Kishore Pradhan & Arya Aditanshu Behera  | - Implement user authentication,login and register page and cookies+session storage.  |
+| **Admin Dashboard**               | Hemanth Naidu Bugatha & Raghul Jayaraj               | CRUD operations of the tools and Approve+reject for reviews.|
+| **User Dashboard** | Ravee Raghul C & Amal Falah                  | User Add Reviews + View Tools + Documentation  |
